@@ -1,0 +1,28 @@
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+*.backup
+backend/.official_demo_login.txt
+
+# Python virtual environments & bytecode
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Uploaded user documents
+backend/uploads/
+
+# Node & build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs & OS files
+logs
+*.log
+.DS_Store
+Thumbs.db

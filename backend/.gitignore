@@ -1,0 +1,6 @@
+.env
+.env.backup
+.official_demo_login.txt
+venv/
+__pycache__/
+*.pyc
